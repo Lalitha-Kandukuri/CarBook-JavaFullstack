@@ -1,0 +1,163 @@
+/* Import Bootstrap CSS */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+:root {
+  --bg-color: #121212;
+  --card-bg: #1e1e1e;
+  --input-bg: #2d2d2d;
+  --primary-orange: #fd7e14;
+  --hover-orange: #e0680d;
+  --text-white: #ffffff;
+  --text-muted: #a0a0a0;
+  --border-color: #3d3d3d;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-white);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-orange);
+}
+
+/* Custom Orange Theme Buttons */
+.btn-orange {
+  background-color: var(--primary-orange);
+  color: var(--text-white);
+  border: none;
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-orange:hover {
+  background-color: var(--hover-orange);
+  color: var(--text-white);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(253, 126, 20, 0.4);
+}
+
+.btn-orange-outline {
+  background-color: transparent;
+  color: var(--primary-orange);
+  border: 2px solid var(--primary-orange);
+  font-weight: 600;
+  padding: 0.5rem 1.4rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+.btn-orange-outline:hover {
+  background-color: var(--primary-orange);
+  color: var(--text-white);
+}
+
+/* Cards styling */
+.custom-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+}
+
+.custom-card-header {
+  background-color: var(--primary-orange);
+  color: var(--text-white);
+  padding: 1rem;
+  font-weight: bold;
+  text-align: center;
+  font-size: 1.3rem;
+  letter-spacing: 1px;
+}
+
+/* Form Inputs */
+.form-control, .form-select {
+  background-color: var(--input-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-white) !important;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+}
+
+.form-control:focus, .form-select:focus {
+  background-color: var(--input-bg);
+  border-color: var(--primary-orange);
+  box-shadow: 0 0 0 0.25rem rgba(253, 126, 20, 0.25);
+}
+
+.form-label {
+  color: var(--primary-orange);
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+/* Navbar */
+.navbar-custom {
+  background-color: var(--card-bg) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-brand-custom {
+  color: var(--primary-orange) !important;
+  font-weight: bold;
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.nav-link-custom {
+  color: var(--text-white) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-link-custom:hover, .nav-link-custom.active {
+  color: var(--primary-orange) !important;
+}
+
+/* Tables */
+.table-custom {
+  background-color: var(--card-bg);
+  color: var(--text-white);
+}
+
+.table-custom th {
+  background-color: #252525;
+  color: var(--primary-orange);
+  border-bottom: 2px solid var(--border-color);
+  font-weight: 600;
+}
+
+.table-custom td {
+  border-bottom: 1px solid var(--border-color);
+  vertical-align: middle;
+}
+
+/* Animation utilities */
+.fade-in {
+  animation: fadeIn 0.5s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

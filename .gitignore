@@ -1,0 +1,20 @@
+# Build and dependency directories
+node_modules/
+dist/
+target/
+**/target/
+apache-maven-3.9.6/
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+.settings/
+.project/
+.classpath/
+.factorypath/
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
